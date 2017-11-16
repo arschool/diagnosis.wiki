@@ -99,3 +99,6 @@ let gotoQ1 = () => {
 	ars.showTextQ(qnum, title, choices);
 };
 ```
+
+画面を表示してみましょう。下記のようになれば成功です。  
+
