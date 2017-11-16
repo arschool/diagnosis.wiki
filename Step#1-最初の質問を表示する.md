@@ -102,3 +102,4 @@ let gotoQ1 = () => {
 
 画面を表示してみましょう。下記のようになれば成功です。  
 ![](img/diagnosis_step1_last.jpg)
+<img src="https://user-images.githubusercontent.com/2345271/32879297-cbe52dc6-caec-11e7-98bb-57ed38f0b7ed.jpg" style="width:60px;">
