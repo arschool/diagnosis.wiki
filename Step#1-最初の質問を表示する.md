@@ -1,10 +1,11 @@
-# 使うファイル
-js/question.js
+# 修正するファイル
+## js/question.js
 
 # initQ() 最初に呼ばれる関数
 このアプリでは、最初に`initQ`という関数が呼ばれます。まずこの関数を作りましょう。  
 関数は下記のようにします。
-```
+
+```javascript:aa.js
 let initQ = () => {
 };
 ```
