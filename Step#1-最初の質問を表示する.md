@@ -101,7 +101,4 @@ let gotoQ1 = () => {
 ```
 
 画面を表示してみましょう。下記のようになれば成功です。  
-<img src="img/diagnosis_step1_last.jpg" style="width:200px;">
 <img src="img/diagnosis_step1_last.jpg" width="50%">
-<img src="img/diagnosis_step1_last.jpg" width="200">
-<img src="https://user-images.githubusercontent.com/2345271/32879297-cbe52dc6-caec-11e7-98bb-57ed38f0b7ed.jpg" width="60">
