@@ -101,4 +101,4 @@ let gotoQ1 = () => {
 ```
 
 画面を表示してみましょう。下記のようになれば成功です。  
-
+![](img/diagnosis_step1_last.jpg)
