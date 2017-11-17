@@ -6,9 +6,9 @@
 [demo|https://muranot.github.io/diagnosis/www/index.html]
 
 # 画面イメージ
-<img src="wiki/img/home/page_q1.jpg">
-<img src="wiki/img/home/page_q2.jpg">
-<img src="wiki/img/home/page_result.jpg">
+<img src="wiki/img/home/page_q1.jpg" width="25%">
+<img src="wiki/img/home/page_q2.jpg" width="25%">
+<img src="wiki/img/home/page_result.jpg" width="25%">
 
 # 学習のステップ
 ## Step1. 診断アプリを企画する
