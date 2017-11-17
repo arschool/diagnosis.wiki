@@ -3,7 +3,7 @@
 質問や診断結果を好きなものに変えて遊びましょう。
 
 ## demo
-[demo|https://muranot.github.io/diagnosis/www/index.html]
+[demoページ](https://muranot.github.io/diagnosis/www/index.html)
 
 # 画面イメージ
 <img src="wiki/img/home/page_q1.jpg" width="25%">
@@ -11,11 +11,11 @@
 <img src="wiki/img/home/page_result.jpg" width="25%">
 
 # 学習のステップ
-## Step1. 診断アプリを企画する
+## [[Step#1. 診断アプリを企画する]]
 問題を何問にするか、答えを何パターンにするかなど、どんな診断アプリにするか企画して、企画書を作ります。  
 このStepではまだプログラミングはしません。
 
-## Step2. 開発の準備をする
+## [[Step#1. 開発の準備をする]]
 診断アプリの開発の元となるものを準備します。  
 
 ## Step3. 1問目を表示する
