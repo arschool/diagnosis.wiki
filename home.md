@@ -2,8 +2,13 @@
 診断アプリは、質問に答えると、あなたが何タイプか分かるアプリです。  
 質問や診断結果を好きなものに変えて遊びましょう。
 
+## demo
+[demo|https://muranot.github.io/diagnosis/www/index.html]
+
 # 画面イメージ
-（イメージ配置）
+<img src="wiki/img/home/page_q1.jpg">
+<img src="wiki/img/home/page_q2.jpg">
+<img src="wiki/img/home/page_result.jpg">
 
 # 学習のステップ
 ## Step1. 診断アプリを企画する
