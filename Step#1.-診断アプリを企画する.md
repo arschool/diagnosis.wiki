@@ -2,7 +2,7 @@
 ここで決めた内容に沿ってプログラミングしますが、後で変更もできますので、あまり時間をかけすぎないようにします・
 
 ## 企画のイメージ
-<img src="wiki/img/planning/wireframe_sample.jpg" width="80%">
+<img src="img/planning/wireframe_sample.jpg" width="80%">
 
 
 ## どんな診断にするか
@@ -26,11 +26,11 @@
 質問は、文章で選ぶタイプと、写真で選ぶタイプがありますので、それぞれの質問でどちらにするか決めます。
 
 ### 文章で選ぶタイプ
-<img src="wiki/img/home/page_q1.jpg" width="25%">
+<img src="img/home/page_q1.jpg" width="25%">
 
 
 ### 写真で選ぶタイプ
-<img src="wiki/img/home/page_q2.jpg" width="25%">
+<img src="img/home/page_q2.jpg" width="25%">
 
 
 
