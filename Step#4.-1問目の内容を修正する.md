@@ -33,4 +33,4 @@ let choices = [
 
 ## 修正確認
 下図のように、企画した内容に修正されていればOKです。  
-<img src="img/diagnosis_step1_last.jpg" width="50%">
+<img src="img/home/page_q1.jpg" width="50%">
