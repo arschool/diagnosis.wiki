@@ -19,7 +19,7 @@ let selectAnswer = (qnum) => {
 };
 ```
 
-では続いて、'gotoResult'を作りましょう。
+では続いて、`gotoResult`を作りましょう。
 
 ## gotoResult // 診断結果ページへ移動する処理
 `gotoResult`は引数はありません。下記のように、今まで同様作成します。
@@ -66,4 +66,31 @@ let gotoResult = () => {
 	// ページを移動する
 	location.href = "result.html?r="+result;
 };
+```
+
+ではこのステップの最後に、診断結果を計算する関数`getResult`を作りましょう。
+
+## getResult // 診断結果を計算する
+`getResult`は`gotoResult`でやったように、`answers`を引数として、計算結果を返します。  
+なので、そこまで作ります。
+```
+let getResult = (answers) => {
+	//質問1の回答は下記で取れる。
+	let q1 = answers.q1;
+
+	//結果
+	let result = 0;
+
+	if(q1 == 0){
+		result = 1;
+	}
+	else if(q1 == 1){
+		result = 2;
+	}
+	else if(q1 == 2){
+		result = 3;
+	}
+	
+	return result;
+}
 ```
