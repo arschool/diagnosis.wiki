@@ -28,26 +28,18 @@ let gotoResult = () => {
 };
 ```
 `gotoResult`でやることは3つです。
-1. 今まで答えた回答を取得
-2. 診断結果を取得（診断結果が何番か）
-3. 診断結果ページに移動
+1. 診断結果を取得（診断結果が何番か）
+2. 診断結果ページに移動
 
-1. 今まで答えた回答を取得
-これは、`ars.getAnswers()`を呼ぶと取得できます。  
-戻ってきた値を、変数`answers`に入れましょう。  
-```
-// 今まで答えた回答を取得
-let answers = ars.getAnswers();
-```
-
-2. 診断結果を取得（診断結果が何番か）
-これは、この後で作る`getResult`で計算するようにします。関数`getResult`に、変数`answers`を渡すと、診断結果`result`が取れるようにしましょう。
+では1つずつ見ていきます。
+1. 診断結果を取得（診断結果が何番か）
+これは、この後で作る`getResult`で計算するようにします。関数`getResult`は、診断結果`result`が取れるように後で作ります。
 ```
 // 診断結果を取得（診断結果が何番か）
-let result = getResult(answers);
+let result = getResult();
 ```
 
-3. 診断結果ページに移動
+2. 診断結果ページに移動
 これは少し難しいので、下記をそのまま書いてください。
 ```
 // ページを移動する
@@ -57,9 +49,6 @@ location.href = "result.html?r="+result;
 全部で下記のようになっていればOKです。
 ```
 let gotoResult = () => {
-	// 今まで答えた回答を取得
-	let answers = ars.getAnswers();
-
 	// 診断結果を取得（診断結果が何番か）
 	let result = getResult(answers);
 
@@ -71,12 +60,44 @@ let gotoResult = () => {
 ではこのステップの最後に、診断結果を計算する関数`getResult`を作りましょう。
 
 ## getResult // 診断結果を計算する
-`getResult`は`gotoResult`でやったように、`answers`を引数として、計算結果を返します。  
+`getResult`は`gotoResult`でやったように、`計算結果を返します。  
 なので、そこまで作ります。
+```
+let getResult = () => {
+	//結果
+	let result = 0;
+
+	return result;
+}
+```
+これで、とりあえず常に診断結果が0ですが、関数`getResult`ができました。  
+では、回答結果に合わせて診断結果を変えましょう。  
+
+まず回答結果ですが、質問1の答えを変数`q1`に入れましょう。回答結果は下記のようにとれます。  
+```
+//質問1の回答は下記で取れる。
+let q1 = ars.getAnswer(1);
+```
+`ars.getAnswer()`という関数は、質問番号を引数で渡すと、その回答結果を返してくれます。  
+
+ではその回答結果によって、診断結果を変えましょう・
+```
+	if(q1 == 0){
+		result = 1;
+	}
+	else if(q1 == 1){
+		result = 2;
+	}
+	else if(q1 == 2){
+		result = 3;
+	}
+```
+質問1の選択肢が0の場合は診断結果result=1, 選択肢が1の場合は診断結果result=2,選択肢が2の場合は診断結果result=3 になるようにしました。
+
 ```
 let getResult = (answers) => {
 	//質問1の回答は下記で取れる。
-	let q1 = answers.q1;
+	let q1 = ars.getAnswer(1);
 
 	//結果
 	let result = 0;
