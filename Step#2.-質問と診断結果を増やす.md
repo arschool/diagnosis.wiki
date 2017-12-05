@@ -4,6 +4,8 @@
 質問2は、画像を選択するものにします。選択肢(画像)は4つにしましょう。  
 画像を用意しておいてください。  
 
+<br>
+<br>
   
 # Step#2.2 質問2を表示する関数を作る
 
@@ -88,46 +90,47 @@ q.type('i');
 選択肢を追加する `q.sentakusi()` では、今回は画像を選ぶ質問なので、選択肢それぞれの画像のパスを書きます。画像のパスは、それぞれ、アップロードした画像に合わせてください。
 
 ```javascript
-    // 選択肢を追加していく
-    q.sentakusi('やっぱり、ぐるぐる回って楽しい山手線！');
-    q.sentakusi('まっすぐ東西に伸びる、中野も通る中央線！');
-    q.sentakusi('池袋から新宿まで、ぐるっと遠回りの丸ノ内線！');
-    q.sentakusi('混んでるけどぐんぐん飛ばす湘南新宿ライナー！');
+// 選択肢を追加していく
+q.sentakusi('やっぱり、ぐるぐる回って楽しい山手線！');
+q.sentakusi('まっすぐ東西に伸びる、中野も通る中央線！');
+q.sentakusi('池袋から新宿まで、ぐるっと遠回りの丸ノ内線！');
+q.sentakusi('混んでるけどぐんぐん飛ばす湘南新宿ライナー！');
 ```
 ↓
 ```javascript
-    // 選択肢を追加していく
-    q.sentakusi('img/situmon1.jpg');
-    q.sentakusi('img/situmon2.jpg');
-    q.sentakusi('img/situmon3.jpg');
-    q.sentakusi('img/situmon4.jpg');
+// 選択肢を追加していく
+q.sentakusi('img/situmon1.jpg');
+q.sentakusi('img/situmon2.jpg');
+q.sentakusi('img/situmon3.jpg');
+q.sentakusi('img/situmon4.jpg');
 ```
 
 `miseruQ2()`全体だと下記のようになります。
 
 ```javascript
-    let miseruQ2 = () => {
-            // 質問を始めるときは new Situmon(?)する
-            // 引数(?)は、質問の番号（質問2なので2をセット）
-            let q = new Situmon(2);
-    
-            // 質問文
-            q.bun('あなたは電車旅行中です。駅ビルでレストランに入りました。お昼ごはんにどれを食べますか？');
-    
-            // 選択肢が文章の場合はt, 画像の場合はiをセット
-            q.syurui('i');
-    
-            // 選択肢を追加していく
-            q.sentakusi('img/situmon1.jpg');
-            q.sentakusi('img/situmon2.jpg');
-            q.sentakusi('img/situmon3.jpg');
-            q.sentakusi('img/situmon4.jpg');
-    
-    };
+let miseruQ2 = () => {
+    // 質問を始めるときは new Situmon(?)する
+    // 引数(?)は、質問の番号（質問2なので2をセット）
+    let q = new Situmon(2);
+
+    // 質問文
+    q.bun('あなたは電車旅行中です。駅ビルでレストランに入りました。お昼ごはんにどれを食べますか？');
+
+    // 選択肢が文章の場合はt, 画像の場合はiをセット
+    q.syurui('i');
+
+    // 選択肢を追加していく
+    q.sentakusi('img/situmon1.jpg');
+    q.sentakusi('img/situmon2.jpg');
+    q.sentakusi('img/situmon3.jpg');
+    q.sentakusi('img/situmon4.jpg');
+
+};
 ```
 これで質問2を表示する関数`miseruQ2`は完成ですが、まだ表示されません。次に表示するように変更していきます。
 
-
+<br>
+<br>
   
   
 # Step#2.3 質問1 → 質問2 → 診断結果となるようにする
@@ -182,7 +185,8 @@ let eranda = (bangou) => {
 □ 質問2を答えると、診断結果ページが表示される  
 
 
-  
+<br>
+<br>
   
 # Step#2.4 診断の関数を修正する
 
@@ -307,7 +311,9 @@ let keisan = () => {
 };
 ```
 
-----------
+<br>
+<br>
+
 # Step#2.5 期待通り動くか確かめる
 
 ここまでできたら、質問に答えてみて、回答が期待どおりか試してみましょう。  

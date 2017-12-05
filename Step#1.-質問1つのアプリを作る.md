@@ -4,17 +4,21 @@
 アプリのタイトル、質問や診断結果を考えて企画しましょう。
 
 
-## デモ（TODO リンク）の企画例
+## デモの企画例
+こちらで確認できます。
+[デモページ](https://arschool.github.io/diagnosis/demo/index.html)
+（スマホで見てください）
+
 
 アプリのタイトル  
     ArSchoolで電車診断  
 
 診断結果  
-<img src="img/planning/wf_result.jpg" width="90%">  
+<img src="img/planning/wf_result.jpg" width="95%">  
 
 
 質問（文章を選択するパターンと、画像を選択するパターンの2つから選べます）  
-<img src="img/planning/wf_question.jpg" width="90%">  
+<img src="img/planning/wf_question.jpg" width="95%">  
   
 企画を考えたら、ノートに書きましょう。  
 また、必要な画像を集めましょう。
@@ -58,8 +62,8 @@ cloud9（クラウドナイン） ( https://c9.io/login ) でログインしま�
 右側の画面（プレビュー画面と呼びます）で、質問の選択肢を選ぶと、診断結果が表示されるか、確認しましょう。  
 下図のようになればOKです。
 
-<img src="img/setup/cloud9_fisrt_pv1.jpg" width="50%">
-<img src="img/setup/cloud9_fisrt_pv2.jpg" width="50%">  
+<img src="img/setup/cloud9_fisrt_pv1.jpg" width="48%">
+<img src="img/setup/cloud9_fisrt_pv2.jpg" width="48%">  
 
 チェックポイント  
 □ cloud9にログインする  
@@ -91,7 +95,7 @@ ars.taitoru('ArSchoolで電車診断');
 
 これで、画面がどうなったか確認しましょう。下記のように変更されていればOKです。
 
-<img src="img/step1/step1_title_update.jpg" width="90%">  
+<img src="img/step1/step1_title_update.jpg" width="95%">  
 
 `kaisi()`全体では下記になります。
 
