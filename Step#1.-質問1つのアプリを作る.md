@@ -10,11 +10,11 @@
     ArSchoolで電車診断  
 
 診断結果  
-<img src="img/planning/wf_result.jpg" width="50%">  
+<img src="img/planning/wf_result.jpg" width="90%">  
 
 
 質問（文章を選択するパターンと、画像を選択するパターンの2つから選べます）  
-<img src="img/planning/wf_question.jpg" width="50%">  
+<img src="img/planning/wf_question.jpg" width="90%">  
   
 企画を考えたら、ノートに書きましょう。  
 また、必要な画像を集めましょう。
@@ -34,7 +34,8 @@
 □ 最初に作る質問1つ、選択肢4つを決める  
 □ 最初に作る診断結果4つを決める  
 
-  
+<br> 
+<br>
   
 # Step#1.2 プログラミングの準備をする
 
@@ -51,14 +52,14 @@ cloud9（クラウドナイン） ( https://c9.io/login ) でログインしま�
 2. 中央に`index.html`が表示される
 3. 上部の`Preview > Live Preview File (index.html)`を選択
 4. 右側に画面（プレビューといいます）が表示される
-<img src="img/setup/cloud9_first_view.jpg" width="80%">  
+<img src="img/setup/cloud9_first_view.jpg" width="90%">  
 
 
 右側の画面（プレビュー画面と呼びます）で、質問の選択肢を選ぶと、診断結果が表示されるか、確認しましょう。  
 下図のようになればOKです。
 
-<img src="img/setup/cloud9_first_pv1.jpg" width="50%">
-<img src="img/setup/cloud9_first_pv2.jpg" width="50%">  
+<img src="img/setup/cloud9_fisrt_pv1.jpg" width="50%">
+<img src="img/setup/cloud9_fisrt_pv2.jpg" width="50%">  
 
 チェックポイント  
 □ cloud9にログインする  
@@ -66,8 +67,10 @@ cloud9（クラウドナイン） ( https://c9.io/login ) でログインしま�
 □ プレビューエリアに、質問画面が表示される  
 □ プレビューエリアで質問をクリックしたら、診断結果画面が表示される  
 
-  
-  
+
+<br>
+<br>
+
 # Step#1.3 アプリのタイトルを変更する
 
 このステップでは、アプリのタイトルを修正します。
@@ -88,7 +91,7 @@ ars.taitoru('ArSchoolで電車診断');
 
 これで、画面がどうなったか確認しましょう。下記のように変更されていればOKです。
 
-<img src="img/step1/step1_title_update.jpg" width="50%">  
+<img src="img/step1/step1_title_update.jpg" width="90%">  
 
 `kaisi()`全体では下記になります。
 
@@ -107,7 +110,8 @@ let kaisi = () => {
 □ プレビューで再読込して確認する方法が分かった  
 □ アプリのタイトルが変更できた  
 
-  
+<br>
+<br>
   
 # Step#1.4 質問を変更する
 
@@ -131,6 +135,7 @@ q.bun('あなたが小学校から塾に通うとします。そのときに乗�
 
 プレビューで確認してみましょう。問題文が変わっていればOKです。
 
+<br>
 
 ## 選択肢を修正
 
@@ -186,13 +191,13 @@ let miseruQ1 = () => {
 };
 ```
 
-
+<br>
 
 ## 修正できたか確認する
 
 ここまでで画面を見てみましょう。質問文と選択肢がちゃんと思ったとおりに変更されて、クリックすると、今までどおり診断結果に行けばOKです。
 
-<img src="img/step1/step1_q1_updated.jpg" width="50%">
+<img src="img/step1/step1_q1_updated.jpg" width="60%">
 
 
 チェックポイント  
@@ -201,7 +206,8 @@ let miseruQ1 = () => {
 □ 質問1の選択肢をクリックすると、今までどおり、診断結果に行けた  
 
 
-  
+<br>
+<br>
   
 # Step#1.5 診断結果を変更する
 
@@ -233,8 +239,8 @@ if(kekka == 1){
 ・`Select files` でアップロードしたいファイルを選ぶ（Shiftでまとめて選べる）  
 （フォルダに直接ドラッグ&ドロップでもアップロードできます）  
 
-<img src="img/setup/cloud9_img_upload1.png" width="40%">
-<img src="img/setup/cloud9_img_upload2.png" width="40%">
+<img src="img/setup/cloud9_img_upload1.png" width="30%">
+<img src="img/setup/cloud9_img_upload2.png" width="68%">
 
 `midasi`,  `gazo`,  `setumei`をそれぞれ修正します。  
 `image` は先ほどアップロードした画像のパスにします。
@@ -317,7 +323,8 @@ let miseruKekka = (kekka) => {
 □ 診断結果1の見出し、画像、説明文が修正できた  
 □ 診断結果2〜4も診断結果1と同様に修正できた  
 
-
+<br>
+<br>
   
 # Step#1.6 診断結果を変える
 ## 修正対象のファイル :  situmon.js
@@ -399,7 +406,8 @@ else if(a1 == 3) {
 □ 質問1の選択肢によって診断結果を変更できる  
 □ 選択肢1〜4をそれぞれ選んだときに、期待どおりの診断結果になる  
 
-  
+<br>
+<br>
   
 # Step#1.7 確認
 
