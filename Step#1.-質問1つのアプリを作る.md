@@ -19,7 +19,7 @@
 
 質問（文章を選択するパターンと、画像を選択するパターンの2つから選べます）  
 <img src="img/planning/wf_question.jpg" width="95%">  
-  
+
 企画を考えたら、ノートに書きましょう。  
 また、必要な画像を集めましょう。
 
@@ -38,32 +38,16 @@
 □ 最初に作る質問1つ、選択肢4つを決める  
 □ 最初に作る診断結果4つを決める  
 
-<br> 
 <br>
-  
+<br>
+
 # Step#1.2 プログラミングの準備をする
 
-cloud9（クラウドナイン） ( https://c9.io/login ) でログインします
+cloud9（クラウドナイン） ( https://c9.io/login ) でログインします  
+cloud9の使い方は、下記URLにあります。  
+https://github.com/arschool/cloud9/wiki  
 
-ログインできたら、プロジェクト *diagnosis* をクリックします。
-
-<img src="img/setup/cloud9_workspace.jpg" width="80%">
-
-
-下記順番で操作します。
-
-1. 左側で、`/diagnosis/www/lsesson/index.html` を選択（ダブルクリック）
-2. 中央に`index.html`が表示される
-3. 上部の`Preview > Live Preview File (index.html)`を選択
-4. 右側に画面（プレビューといいます）が表示される
-<img src="img/setup/cloud9_first_view.jpg" width="90%">  
-
-
-右側の画面（プレビュー画面と呼びます）で、質問の選択肢を選ぶと、診断結果が表示されるか、確認しましょう。  
-下図のようになればOKです。
-
-<img src="img/setup/cloud9_fisrt_pv1.jpg" width="48%">
-<img src="img/setup/cloud9_fisrt_pv2.jpg" width="48%">  
+ログインできたら、プロジェクト *arschool/diagnosis* を選んでください。　　
 
 チェックポイント  
 □ cloud9にログインする  
@@ -116,7 +100,7 @@ let kaisi = () => {
 
 <br>
 <br>
-  
+
 # Step#1.4 質問を変更する
 
 このステップでは、質問1を企画の内容に変更します。
@@ -212,7 +196,7 @@ let miseruQ1 = () => {
 
 <br>
 <br>
-  
+
 # Step#1.5 診断結果を変更する
 
 このステップでは、診断結果を、企画の内容に変更していきます。
@@ -237,14 +221,9 @@ if(kekka == 1){
 
 まずは診断結果1で使う写真を、`img` フォルダにアップロードします。ファイル名は分かりやすいものにしましょう。日本語は禁止です。
 
-アップロードは下記方法です。  
-・アップロードしたいフォルダ（`lesson/img`）をクリック  
-・メニューから、`File > Upload Local FIles...` を選択  
-・`Select files` でアップロードしたいファイルを選ぶ（Shiftでまとめて選べる）  
-（フォルダに直接ドラッグ&ドロップでもアップロードできます）  
+アップロード方法はcloud9の使い方に書いてあります。  
+https://github.com/arschool/cloud9/wiki/4.%E7%94%BB%E5%83%8F%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89  
 
-<img src="img/setup/cloud9_img_upload1.png" width="30%">
-<img src="img/setup/cloud9_img_upload2.png" width="68%">
 
 `midasi`,  `gazo`,  `setumei`をそれぞれ修正します。  
 `image` は先ほどアップロードした画像のパスにします。
@@ -329,7 +308,7 @@ let miseruKekka = (kekka) => {
 
 <br>
 <br>
-  
+
 # Step#1.6 診断結果を変える
 ## 修正対象のファイル :  situmon.js
 
@@ -412,7 +391,7 @@ else if(a1 == 3) {
 
 <br>
 <br>
-  
+
 # Step#1.7 確認
 
 ここまでできたら、Step#1は完成しているはずです。最後に、いろいろチェックしましょう。
@@ -421,4 +400,3 @@ else if(a1 == 3) {
 □ 質問が修正できた  
 □ 診断結果が修正できた  
 □ 質問をクリックすると診断結果が表示される  
-
