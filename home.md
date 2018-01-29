@@ -4,7 +4,7 @@
 
 
 ## デモページ
-[デモページ](https://arschool.github.io/diagnosis/demo/index.html)
+[デモページ](https://arschool.github.io/diagnosis/index.html)
 （スマホで見てください）
 
 # 画面イメージ
